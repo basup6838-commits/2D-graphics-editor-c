@@ -1,0 +1,33 @@
+
+1. Create a graphics window with a drawing canvas.
+2. Display a menu with options:
+   - Draw Line
+   - Draw Rectangle
+   - Draw Circle
+   - Save Drawing Information
+   - Exit
+
+3. The program should:
+   - Accept user input for coordinates and dimensions.
+   - Draw selected shapes on the canvas.
+   - Allow changing drawing colors.
+   - Maintain a menu-driven interface using loops and switch-case statements.
+   - Clear the canvas when requested.
+   - Handle invalid menu choices graceful.
+   Day 1:
+   - Create graphics window.
+   - Design main menu structure.
+   - Implement basic canvas.
+
+   Day 2:
+   - Implement all drawing functions.
+   - Add color selection.
+   - Add clear screen functionality.
+   - Finalize menu-driven workflow.
+   - Test and debug the complete project.
+
+6. Output:
+   - Fully working C program.
+   - Menu-driven user interface.
+   - Interactive graphics drawing system.
+   - Well-commented source code suitable for academic project submission.
